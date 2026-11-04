@@ -1,0 +1,69 @@
+# Awesome Circular Resources
+
+A curated list of open tools, data and policies for battery circularity, mineral traceability and resource transparency.
+
+Maintained by [Enkhtsetseg Shirendev](https://github.com/Shirendev1), founder of MCBI (Mongolia Circular Battery Initiative). Contributions are welcome. See [How to contribute](#how-to-contribute).
+
+## Contents
+
+- [Battery circularity](#battery-circularity)
+- [Mineral traceability](#mineral-traceability)
+- [Resource transparency](#resource-transparency)
+- [Trade and production data](#trade-and-production-data)
+- [Circular economy knowledge](#circular-economy-knowledge)
+- [Mongolia](#mongolia)
+- [Projects by the maintainer](#projects-by-the-maintainer)
+
+## Battery circularity
+
+- [EU Battery Regulation (2023/1542)](https://eur-lex.europa.eu/eli/reg/2023/1542/oj) - EU law covering the full battery life cycle, including the digital battery passport, recycled content and producer responsibility.
+- [Battery Pass](https://thebatterypass.eu/) - Consortium project that prepares content and technical standards for the EU battery passport.
+- [Global Battery Alliance - Battery Passport](https://www.globalbattery.org/battery-passport/) - Multi-stakeholder initiative for a global battery passport.
+- [Battery Archive](https://www.batteryarchive.org/) - Open repository of battery cycling data.
+- [PyBaMM](https://github.com/pybamm-team/PyBaMM) - Open-source Python library for battery modelling.
+
+## Mineral traceability
+
+- [OECD Due Diligence Guidance for Minerals](https://mneguidelines.oecd.org/mining.htm) - The main international guidance for responsible mineral supply chains.
+- [Responsible Minerals Initiative](https://www.responsiblemineralsinitiative.org/) - Industry tools and standards for responsible mineral sourcing.
+- [ITSCI](https://www.itsci.org/) - Traceability and due diligence programme for tin, tantalum and tungsten in Central Africa.
+- [Minespider](https://www.minespider.com/) - Digital product passports and blockchain-based traceability for raw materials.
+
+## Resource transparency
+
+- [EITI](https://eiti.org/) - Global standard for disclosing information on oil, gas and mining revenues.
+- [ResourceContracts.org](https://www.resourcecontracts.org/) - Open repository of oil, gas and mining contracts.
+- [Natural Resource Governance Institute](https://resourcegovernance.org/) - Research and data on governance of natural resources.
+- [Open Ownership](https://www.openownership.org/) - Standards and support for beneficial ownership transparency.
+
+## Trade and production data
+
+- [UN Comtrade](https://comtradeplus.un.org/) - Official international trade statistics.
+- [Observatory of Economic Complexity (OEC)](https://oec.world/) - Visual trade data by country and product.
+- [USGS Mineral Commodity Summaries](https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries) - Yearly production and reserve data for more than 90 minerals.
+
+## Circular economy knowledge
+
+- [Ellen MacArthur Foundation](https://www.ellenmacarthurfoundation.org/) - Research and resources on the circular economy.
+- [Circularity Gap Report](https://www.circularity-gap.world/) - Yearly measurement of how circular the world economy is.
+- [openLCA](https://www.openlca.org/) - Free, open-source software for life cycle assessment.
+
+## Mongolia
+
+- [EITI Mongolia](https://eiti.org/countries/mongolia) - Mongolia's mining revenue disclosures.
+- [Mineral Resources and Petroleum Authority of Mongolia (MRPAM)](https://mrpam.gov.mn/) - Government authority for mining licenses, the mining cadastre and reporting.
+
+## Projects by the maintainer
+
+- [Circular Battery Systems for Mongolia](https://github.com/Shirendev1/Circular-Battery-Systems-for-Mongolia) - Research and pilot materials for battery circularity in Mongolia.
+- [Mongolia Resource Mirror](https://github.com/Shirendev1/mongolia-resource-mirror) - Pilot registry for mine output and its composition (demo data only).
+
+## How to contribute
+
+1. Open an issue or a pull request with the link.
+2. Add one line: `- [Name](link) - Short description.`
+3. Only add open, free or public resources.
+
+## License
+
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) - You can use this list freely.
