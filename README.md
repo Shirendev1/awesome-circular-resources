@@ -28,6 +28,7 @@ Maintained by [Enkhtsetseg Shirendev](https://github.com/Shirendev1), founder of
 - [Responsible Minerals Initiative](https://www.responsiblemineralsinitiative.org/) - Industry tools and standards for responsible mineral sourcing.
 - [ITSCI](https://www.itsci.org/) - Traceability and due diligence programme for tin, tantalum and tungsten in Central Africa.
 - [Minespider](https://www.minespider.com/) - Digital product passports and blockchain-based traceability for raw materials.
+- [IEA Critical Minerals Policy Tracker](https://www.iea.org/data-and-statistics/data-tools/critical-minerals-policy-tracker) - Searchable database of more than 600 critical mineral policies in over 60 countries, including supply chain traceability and recycling measures.
 
 ## Resource transparency
 
@@ -41,6 +42,8 @@ Maintained by [Enkhtsetseg Shirendev](https://github.com/Shirendev1), founder of
 - [UN Comtrade](https://comtradeplus.un.org/) - Official international trade statistics.
 - [Observatory of Economic Complexity (OEC)](https://oec.world/) - Visual trade data by country and product.
 - [USGS Mineral Commodity Summaries](https://www.usgs.gov/centers/national-minerals-information-center/mineral-commodity-summaries) - Yearly production and reserve data for more than 90 minerals.
+- [IEA Critical Minerals Data Explorer](https://www.iea.org/data-and-statistics/data-tools/critical-minerals-data-explorer) - Interactive demand and supply projections for critical minerals in clean energy technologies, with a free downloadable dataset.
+- [EU Raw Materials Information System (RMIS)](https://rmis.jrc.ec.europa.eu/) - European Commission (JRC) knowledge platform on raw material supply, criticality, material flows and circularity.
 
 ## Circular economy knowledge
 
