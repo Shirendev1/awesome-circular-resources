@@ -21,6 +21,7 @@ Maintained by [Enkhtsetseg Shirendev](https://github.com/Shirendev1), founder of
 - [Global Battery Alliance - Battery Passport](https://www.globalbattery.org/battery-passport/) - Multi-stakeholder initiative for a global battery passport.
 - [Battery Archive](https://www.batteryarchive.org/) - Open repository of battery cycling data.
 - [PyBaMM](https://github.com/pybamm-team/PyBaMM) - Open-source Python library for battery modelling.
+- [OECD Global Landscape of Extended Producer Responsibility](https://www.oecd.org/en/publications/global-landscape-of-extended-producer-responsibility_cdab7f59-en/full-report.html) - 2026 report mapping more than 1,000 producer responsibility regulations in 107 countries, including rules for batteries and electronics.
 
 ## Mineral traceability
 
@@ -36,6 +37,7 @@ Maintained by [Enkhtsetseg Shirendev](https://github.com/Shirendev1), founder of
 - [ResourceContracts.org](https://www.resourcecontracts.org/) - Open repository of oil, gas and mining contracts.
 - [Natural Resource Governance Institute](https://resourcegovernance.org/) - Research and data on governance of natural resources.
 - [Open Ownership](https://www.openownership.org/) - Standards and support for beneficial ownership transparency.
+- [OECD - Governance of Critical Raw Materials in Central Asia](https://www.oecd.org/en/publications/2026/03/advancing-security-and-transparency-for-the-governance-of-critical-raw-materials-in-central-asia_09ced3e9.html) - 2026 report on improving transparency, due diligence and labour rights in the critical raw materials sector of Central Asia.
 
 ## Trade and production data
 
@@ -55,6 +57,7 @@ Maintained by [Enkhtsetseg Shirendev](https://github.com/Shirendev1), founder of
 
 - [EITI Mongolia](https://eiti.org/countries/mongolia) - Mongolia's mining revenue disclosures.
 - [Mineral Resources and Petroleum Authority of Mongolia (MRPAM)](https://mrpam.gov.mn/) - Government authority for mining licenses, the mining cadastre and reporting.
+- [ADB Market Assessment of Critical Minerals in Mongolia](https://www.adb.org/publications/market-assessment-critical-minerals-mongolia) - 2026 open-access report comparing global demand for clean energy minerals with Mongolia's deposits, opportunities and challenges.
 
 ## Projects by the maintainer
 
